@@ -74,7 +74,7 @@ Usage
 
 The interface of FastDiffRunner is almost same as the DiffRunner, expect you may need apply a custom data convertor function and doesn't need to set key field.
 
-```
+```C++
 QList<CustomData> previous, current; 
 
 // load previous and current 
