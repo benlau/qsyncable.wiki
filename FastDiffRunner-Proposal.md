@@ -92,9 +92,14 @@ Request for Comment
 If you have any suggestion toward the design, please feel free to leave a comment here. Thx
 
 Discussion
-----------
+==========
 
 Discussion 1
+------------
+Q_GADGET vs Interface Class
+
+Should it use an abstract interface instead of Q_GADGET?
+
 Example
 
 ```C++
