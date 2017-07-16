@@ -94,11 +94,10 @@ If you have any suggestion toward the design, please feel free to leave a commen
 Discussion
 ----------
 
-1. Should it make an abstract class like QSImmutable instead of using Q_GADGET?
-
+Discussion 1
 Example
-```
 
+```C++
 class QSImmutable {
   bool iSharedWith(const QSImmutable* ) = 0;
   QVariant key() const;
