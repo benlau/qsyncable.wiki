@@ -86,6 +86,17 @@ QList<QSPatch> patches = runner.compare(previous, current);
 runner.patch(listModel, patches);
 ```
 
+Pros & Cons
+===========
+
+Pros
+
+ 1. O(1) comparison for unchanged data 
+
+Cons
+
+ 1. It don't work for JavaScript
+
 Request for Comment
 -------------------
 
