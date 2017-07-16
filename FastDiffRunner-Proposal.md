@@ -90,3 +90,19 @@ Request for Comment
 -------------------
 
 If you have any suggestion toward the design, please feel free to leave a comment here. Thx
+
+Discussion
+----------
+
+1. Should it make an abstract class like QSImmutable instead of using Q_GADGET?
+
+Example
+```
+
+class QSImmutable {
+  bool iSharedWith(const QSImmutable* ) = 0;
+  QVariant key() const;
+  bool hasKey() const; // User should implement this function if key is present in the data structure
+}
+
+```
