@@ -96,17 +96,18 @@ Discussion
 
 Discussion 1
 ------------
-Q_GADGET vs Interface Class
+Interface Class
 
-Should it use an abstract interface instead of Q_GADGET?
+Should it use an abstract interface instead of just using Q_GADGET?
 
 Example
 
 ```C++
 class QSImmutable {
-  bool iSharedWith(const QSImmutable* ) = 0;
+  Q_GADGET
+public:
+  bool iSharedWith(const QSImmutable*) = 0;
   QVariant key() const;
   bool hasKey() const; // User should implement this function if key is present in the data structure
 }
-
 ```
